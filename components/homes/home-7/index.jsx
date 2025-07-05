@@ -3,7 +3,7 @@ import About from "./About";
 import Achievement from "./Achievement";
 import Service from "./Service";
 import Image from "next/image";
-import Portfolio from "./Portfolio";
+import Dashboard from "./Dashboard";
 
 import Steps from "./Steps";
 import Banner from "./Banner";
@@ -47,14 +47,14 @@ export default function Home7({ onePage = false, dark = false }) {
               <div className="row">
                 <div className="col-lg-4 mb-md-60 mb-xs-50">
                   <h2 className="section-title mb-20 wow fadeInUp">
-                    Check recent achievements.
+                    The ALPHA Framework™
                   </h2>
                   <p
                     className="section-descr mb-40 wow fadeInUp"
                     data-wow-delay="0.1s"
                   >
-                    We provide the effective ideas that grow businesses of our
-                    clients.
+                    Adaptive Learning & Predictive Hiring Analytics. The breakthrough system 
+                    that finds top performers before your competition even knows they exist.
                   </p>
                   <div
                     className="local-scroll wow fadeInUp"
@@ -169,9 +169,9 @@ export default function Home7({ onePage = false, dark = false }) {
                   />
                 </div>
                 <p className="section-descr-medium mb-50 mb-sm-40">
-                  Looking for exclusive creative services? Contact us and get
-                  free online consultation for your brand or your client's
-                  brand.
+                  Ready to experience the future of hiring? See how TalentOllie's 
+                  AI-powered platform can transform your recruitment process and 
+                  help you build amazing teams.
                 </p>
                 <div className="local-scroll">
                   {onePage ? (
@@ -243,7 +243,7 @@ export default function Home7({ onePage = false, dark = false }) {
           <div className="row">
             <div className="col-lg-8 offset-lg-2 text-center">
               <h2 className="section-caption-gradient mb-20 mb-xs-10">
-                Our Portfolio
+                Analytics Dashboard
               </h2>
               <div className="section-line-gradient mx-auto mb-20" />
             </div>
@@ -251,22 +251,22 @@ export default function Home7({ onePage = false, dark = false }) {
           <div className="text-center">
             <h3 className="section-title-repeat mb-40 mb-sm-30">
               <span className="section-title-repeat-left" aria-hidden="true">
-                Made with love
+                Data-Driven Insights
               </span>
               <span className="section-title-repeat-right" aria-hidden="true">
-                Made with love
+                Data-Driven Insights
               </span>
               <span className="wow charsAnimInLong-1" data-splitting="chars">
-                <AnimatedText text="Made with love" />
+                <AnimatedText text="Data-Driven Insights" />
               </span>
             </h3>
           </div>
           <div className="row">
             <div className="col-lg-8 offset-lg-2 text-center">
               <p className="text-gray mb-70 mb-sm-50">
-                In auctor ex id urna faucibus porttitor. In feugiat maximus
-                nibh, id sodales mauris interdum at. Etiam eget lorem odio. Duis
-                scelerisque metus ac velit mattis, nec ultricies turpis posuere.
+                Get real-time insights into your hiring performance. Track time-to-hire, 
+                pipeline health, source effectiveness, and diversity metrics all in one 
+                beautiful, intuitive dashboard designed to help you make better decisions.
               </p>
             </div>
           </div>
@@ -274,7 +274,7 @@ export default function Home7({ onePage = false, dark = false }) {
 
           {/* End Works Filter */}
         </div>
-        <Portfolio />
+        <Dashboard />
       </section>
       <section
         className={`small-section ${
@@ -298,8 +298,8 @@ export default function Home7({ onePage = false, dark = false }) {
                   </div>
                   <div className="d-flex align-items-center pt-2 pt-md-0">
                     <p className="section-descr-medium w-100 mb-0">
-                      Like our creative works? Contact us and get free online
-                      consultation for your brand.
+                      Ready to build your dream team? Get started with TalentOllie 
+                      and experience smarter hiring today.
                     </p>
                   </div>
                 </div>
@@ -422,13 +422,13 @@ export default function Home7({ onePage = false, dark = false }) {
           <div className="row wow fadeInUp">
             <div className="col-md-7 offset-md-5 col-lg-6 offset-lg-6 col-xl-5 offset-xl-7">
               <h2 className="section-title mb-40 mb-sm-30">
-                Design Jumpstart for Your Business
+                Hiring Excellence for Your Business
               </h2>
               <p className="mb-50 mb-sm-40">
-                Praesent venenatis justo in ultrices tempor. Donec maximus,
-                dolor a condimentum congue, tellus nisi dictum magna, uttere
-                lorem ipsum viverra massa ex sit amet nulla. Duis lobortis nisl
-                sed aliquam sollicitudin.
+                Stop losing great candidates to slow processes. TalentOllie's 
+                intelligent automation handles the repetitive tasks while you 
+                focus on building meaningful connections with top talent. 
+                Experience hiring that's faster, smarter, and more human.
               </p>
               <div className="local-scroll mb-70 mb-sm-50">
                 {onePage ? (

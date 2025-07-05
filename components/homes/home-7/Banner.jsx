@@ -21,10 +21,10 @@ export default function Banner() {
             onClick={() => setOpen(true)}
             className="big-icon-link-gradient lightbox-gallery-2 mfp-iframe"
           >
-            Play Showreel
+            Watch Product Demo
           </a>
         </div>
-        <div className="opacity-06">1 min. 27 sec.</div>
+        <div className="opacity-06">See TalentOllie in action - 2 min demo</div>
       </div>{" "}
       <ModalVideo
         channel="youtube"

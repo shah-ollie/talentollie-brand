@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-export default function Newslette() {
+export default function Newsletter() {
   return (
     <div className="container position-relative">
       <div className="row">
@@ -18,7 +18,7 @@ export default function Newslette() {
               </div>
               <div className="d-flex align-items-center">
                 <h2 className="section-title-small w-100 mb-0">
-                  Stay informed with our newsletter.
+                  Get hiring insights delivered to your inbox.
                 </h2>
               </div>
             </div>
@@ -34,7 +34,7 @@ export default function Newslette() {
               </label>
               <div className="input-grad-wrap newsletter-field-wrap round">
                 <input
-                  placeholder="Enter your email"
+                  placeholder="Enter your work email"
                   className="newsletter-field input-lg input-grad round form-control mb-0"
                   id="newsletter-email"
                   name="newsletter-email"
@@ -50,7 +50,7 @@ export default function Newslette() {
                 className="newsletter-button btn btn-mod btn-grad btn-large btn-round"
                 data-btn-animate="y"
               >
-                Subscribe Now
+                Get Free Resources
               </button>
             </div>
             <div className="form-tip">

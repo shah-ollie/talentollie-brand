@@ -1,11 +1,11 @@
 export const contactItems = [
   {
     iconClass: "mi-location",
-    title: "Address",
-    text: "Envato Pty Ltd, PO Box 16122 Collins Street, West Victoria.",
+    title: "Headquarters",
+    text: "San Francisco, CA - Remote-First Company",
     link: {
-      url: "https://goo.gl/maps/7Vw1PBhxx5BaXStr8",
-      text: "See Map",
+      url: "#",
+      text: "View on Map",
       rel: "nofollow noopener",
       target: "_blank",
     },
@@ -13,19 +13,19 @@ export const contactItems = [
   {
     iconClass: "mi-email",
     title: "Email",
-    text: "ibthemes21@gmail.com",
+    text: "hello@talentolie.com",
     link: {
-      url: "mailto:ibthemes21@gmail.com",
-      text: "Say Hello",
+      url: "mailto:hello@talentolie.com",
+      text: "Send Message",
     },
   },
   {
     iconClass: "mi-mobile",
-    title: "Phone",
-    text: "+1 837 652 8800",
+    title: "Sales",
+    text: "1-800-HIRING-AI",
     link: {
-      url: "tel:+61383767284",
-      text: "Call now",
+      url: "tel:+18004474642",
+      text: "Schedule a Call",
     },
   },
 ];

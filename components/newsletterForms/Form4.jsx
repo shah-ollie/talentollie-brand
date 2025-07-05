@@ -3,7 +3,7 @@
 export default function Form4() {
   return (
     <form onSubmit={(e) => e.preventDefault()} className="form" id="mailchimp">
-      <div className="mb-20">Stay informed with our newsletter.</div>
+      <div className="mb-20">Get weekly hiring insights and tips delivered to your inbox.</div>
       <div className="mb-20">
         <input
           placeholder="Enter your email"

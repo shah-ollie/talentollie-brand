@@ -4,26 +4,34 @@ import Cta3 from "@/components/homes/home-7/Cta3";
 import Service from "@/components/homes/home-7/Service";
 import Testimonials from "@/components/homes/home-7/Testimonials";
 import { features5 } from "@/data/features";
+import GradientPageWrapper from "@/components/pages/GradientPageWrapper";
 
-import { gradientMultipage } from "@/data/menu";
-import { progressData } from "@/data/skills";
+import { gradientMultipage, gradientMultipageDark } from "@/data/menu";
+const hiringMetrics = [
+  { label: "Hiring Speed Improvement", value: 90 },
+  { label: "Prediction Accuracy", value: 85 },
+  { label: "Candidate Satisfaction", value: 95 },
+  { label: "Cost Reduction", value: 60 },
+  { label: "Quality of Hire Score", value: 88 }
+];
 import Image from "next/image";
 import Link from "next/link";
 const onePage = false;
-const dark = false;
 export const metadata = {
   title:
-    "Gradient Services || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Features - TalentOllie | AI-Powered Hiring Tools & Services",
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Explore TalentOllie's comprehensive suite of AI-powered hiring features. From job description generation to behavioral assessments, transform how you hire.",
 };
 export default function GradientServicesPage() {
   return (
-    <>
-      <div className="theme-gradient">
-        <div className="page" id="top">
-          <nav className="main-nav transparent stick-fixed wow-menubar wch-unset">
-            <Header7 links={gradientMultipage} />
+    <GradientPageWrapper>
+      {(dark) => (
+        <>
+          <div className="theme-gradient">
+            <div className="page" id="top">
+              <nav className="main-nav transparent stick-fixed wow-menubar wch-unset">
+                <Header7 links={dark ? gradientMultipageDark : gradientMultipage} />
           </nav>
           <main id="main">
             <section className="page-section bg-gradient-gray-light-1 bg-scroll overflow-hidden">
@@ -43,14 +51,14 @@ export default function GradientServicesPage() {
                       className="hs-title-1 mb-10 wow fadeInUpShort"
                       data-wow-duration="0.75s"
                     >
-                      Our Services
+                      AI-Powered Features
                     </h1>
 
                     <p
                       className="section-descr mb-0 wow fadeIn"
                       data-wow-delay="0.2s"
                     >
-                      Web design that leaves an impression.
+                      Intelligent tools that transform how you hire.
                     </p>
                   </div>
                 </div>
@@ -98,19 +106,19 @@ export default function GradientServicesPage() {
                         />
                       </div>
                       <p className="section-descr-medium mb-50 mb-sm-40">
-                        Looking for exclusive creative services? Contact us and
-                        get free online consultation for your brand or your
-                        client's brand.
+                        Ready to revolutionize your hiring process? See how 
+                        TalentOllie's AI-powered features can help you build 
+                        amazing teams faster than ever before.
                       </p>
                       <div className="local-scroll">
                         <Link
-                          href={`/gradient-contact${dark ? "-dark" : ""}`}
+                          href={dark ? "/talentolie-get-started-dark" : "/talentolie-get-started"}
                           className="btn btn-mod btn-medium btn-grad btn-round"
                           data-btn-animate="y"
                         >
                           <span className="btn-animate-y">
                             <span className="btn-animate-y-1">
-                              Contact Us
+                              Get Started
                               <i
                                 className="mi-arrow-right size-24 align-center"
                                 aria-hidden="true"
@@ -120,7 +128,7 @@ export default function GradientServicesPage() {
                               className="btn-animate-y-2"
                               aria-hidden="true"
                             >
-                              Contact Us
+                              Get Started
                               <i
                                 className="mi-arrow-right size-24 align-center"
                                 aria-hidden="true"
@@ -159,17 +167,17 @@ export default function GradientServicesPage() {
                 <div className="row wow fadeInUp">
                   <div className="col-md-7 col-lg-6 col-xl-5">
                     <h2 className="section-title mb-40 mb-sm-30">
-                      Design Jumpstart for Your Business
+                      Hiring Excellence for Your Business
                     </h2>
                     <p className="mb-50 mb-sm-40">
-                      Praesent venenatis justo in ultrices tempor. Donec
-                      maximus, dolor a condimentum congue, tellus nisi dictum
-                      magna, uttere lorem ipsum viverra massa ex sit amet nulla.
-                      Duis lobortis nisl sed aliquam sollicitudin.
+                      Stop losing great candidates to slow processes. TalentOllie's 
+                      intelligent automation handles the repetitive tasks while you 
+                      focus on building meaningful connections with top talent. 
+                      Experience hiring that's faster, smarter, and more human.
                     </p>
                     <div className="local-scroll mb-70 mb-sm-50">
                       <Link
-                        href={`/gradient-contact${dark ? "-dark" : ""}`}
+                        href={dark ? "/talentolie-get-started-dark" : "/talentolie-get-started"}
                         className="btn btn-mod btn-medium btn-grad btn-round"
                         data-btn-animate="y"
                       >
@@ -203,19 +211,18 @@ export default function GradientServicesPage() {
                 <div className="row position-relative">
                   <div className="col-md-6 col-lg-5 mb-md-50 mb-sm-30">
                     <h3 className="section-title mb-30">
-                      What our area of&nbsp;expertise?
+                      Our Core Capabilities
                     </h3>
                     <p className="text-gray mb-0">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                      Nam pulvinar vitae neque et porttitor. Integer non dapibus
-                      diam, ac eleifend lectus. In maximus ligula semper metus
-                      pellentesque mattis. Maecenas volutpat, diam enim sagittis
-                      quam.
+                      TalentOllie leverages advanced AI and machine learning to 
+                      deliver exceptional results across every stage of the hiring 
+                      process. Our platform continuously learns and improves, 
+                      ensuring you stay ahead of the competition.
                     </p>
                   </div>
                   <div className="col-md-6 offset-lg-1 pt-10 pt-sm-0">
                     {/* Bar Item */}
-                    {progressData.map((elm, i) => (
+                    {hiringMetrics.map((elm, i) => (
                       <div key={i} className="progress tpl-progress">
                         <div
                           className="progress-bar bg-gradient-primary-1"
@@ -237,12 +244,12 @@ export default function GradientServicesPage() {
                 <div className="row mb-50 mb-sm-50">
                   <div className="col-md-10 offset-md-1 col-lg-8 offset-lg-2 col-xl-6 offset-xl-3 text-center">
                     <h2 className="section-title-small mb-20">
-                      Why choose Resonance?
+                      Why Choose TalentOllie?
                     </h2>
                     <p className="text-gray mb-0">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                      sed do eiusmod tempor incididunt ut labore et dolore magna
-                      aliqua.
+                      We combine proven hiring science with cutting-edge AI to 
+                      deliver a platform that's powerful, intuitive, and designed 
+                      to help you make better hiring decisions every time.
                     </p>
                   </div>
                 </div>
@@ -295,8 +302,10 @@ export default function GradientServicesPage() {
             </div>
             <Footer7 />
           </footer>
-        </div>{" "}
-      </div>
-    </>
+            </div>{" "}
+          </div>
+        </>
+      )}
+    </GradientPageWrapper>
   );
 }

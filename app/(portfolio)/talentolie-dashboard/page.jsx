@@ -1,26 +1,28 @@
 import Footer7 from "@/components/footers/Footer7";
 import Header7 from "@/components/headers/Header7";
 
-import Portfolio from "@/components/homes/home-7/Portfolio";
+import Dashboard from "@/components/homes/home-7/Dashboard";
+import GradientPageWrapper from "@/components/pages/GradientPageWrapper";
 
-import { gradientMultipage } from "@/data/menu";
+import { gradientMultipage, gradientMultipageDark } from "@/data/menu";
 import Image from "next/image";
 import Link from "next/link";
 const onePage = false;
-const dark = false;
 export const metadata = {
   title:
-    "Gradient Portfolio || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Analytics Dashboard - TalentOllie | Real-Time Hiring Insights",
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Visualize your hiring performance with TalentOllie's powerful analytics dashboard. Track metrics, monitor pipeline health, and make data-driven decisions.",
 };
 export default function GradientPortfolioPage() {
   return (
-    <>
+    <GradientPageWrapper>
+      {(dark) => (
+        <>
       <div className="theme-gradient">
         <div className="page" id="top">
           <nav className="main-nav transparent stick-fixed wow-menubar wch-unset">
-            <Header7 links={gradientMultipage} />
+            <Header7 links={dark ? gradientMultipageDark : gradientMultipage} />
           </nav>
           <main id="main">
             <section className="page-section bg-gradient-gray-light-1 bg-scroll overflow-hidden">
@@ -40,14 +42,14 @@ export default function GradientPortfolioPage() {
                       className="hs-title-1 mb-10 wow fadeInUpShort"
                       data-wow-duration="0.75s"
                     >
-                      Portfolio
+                      Analytics Dashboard
                     </h1>
 
                     <p
                       className="section-descr mb-0 wow fadeIn"
                       data-wow-delay="0.2s"
                     >
-                      Explore captivating web design solutions.
+                      Real-time insights that drive better hiring decisions.
                     </p>
                   </div>
                 </div>
@@ -59,7 +61,7 @@ export default function GradientPortfolioPage() {
               }`}
               id="portfolio"
             >
-              <Portfolio />
+              <Dashboard />
             </section>
             <section
               className={`small-section ${
@@ -83,21 +85,21 @@ export default function GradientPortfolioPage() {
                         </div>
                         <div className="d-flex align-items-center pt-2 pt-md-0">
                           <p className="section-descr-medium w-100 mb-0">
-                            Like our creative works? Contact us and get free
-                            online consultation for your brand.
+                            Want to see how data can transform your hiring process? 
+                            Get a personalized demo of our analytics platform.
                           </p>
                         </div>
                       </div>
 
                       <div className="col-md-4 text-center text-md-end pt-20 local-scroll">
                         <Link
-                          href={`/gradient-services${dark ? "-dark" : ""}`}
+                          href={dark ? "/talentolie-get-started-dark" : "/talentolie-get-started"}
                           className="btn btn-mod btn-medium btn-grad btn-round"
                           data-btn-animate="y"
                         >
                           <span className="btn-animate-y">
                             <span className="btn-animate-y-1">
-                              See all services
+                              Book a Demo
                               <i
                                 className="mi-arrow-right size-24 align-center"
                                 aria-hidden="true"
@@ -107,7 +109,7 @@ export default function GradientPortfolioPage() {
                               className="btn-animate-y-2"
                               aria-hidden="true"
                             >
-                              See all services
+                              Book a Demo
                               <i
                                 className="mi-arrow-right size-24 align-center"
                                 aria-hidden="true"
@@ -136,5 +138,7 @@ export default function GradientPortfolioPage() {
         </div>{" "}
       </div>
     </>
+      )}
+    </GradientPageWrapper>
   );
 }

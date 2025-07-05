@@ -39,8 +39,8 @@ export default function Contact() {
             <div className="row">
               <div className="col-md-10 offset-md-1 col-xl-8 offset-xl-2">
                 <h4 className="section-descr-medium mt-n10 mb-30 text-center">
-                  Drop us a line to get your next project started. We'd love to
-                  hear from you.
+                  See TalentOllie in action. Schedule a personalized demo 
+                  or start your 14-day free trial.
                 </h4>
               </div>
             </div>
@@ -90,6 +90,44 @@ export default function Contact() {
                   {/* End Email */}
                 </div>
               </div>
+              <div className="row">
+                <div className="col-md-6">
+                  {/* Company */}
+                  <div className="form-group">
+                    <label htmlFor="company">Company</label>
+                    <div className="input-grad-wrap round">
+                      <input
+                        type="text"
+                        name="company"
+                        id="company"
+                        className="input-md input-grad round form-control"
+                        placeholder="Enter your company name"
+                        required
+                        aria-required="true"
+                      />
+                    </div>
+                  </div>
+                  {/* End Company */}
+                </div>
+                <div className="col-md-6">
+                  {/* Job Title */}
+                  <div className="form-group">
+                    <label htmlFor="job_title">Job Title</label>
+                    <div className="input-grad-wrap round">
+                      <input
+                        type="text"
+                        name="job_title"
+                        id="job_title"
+                        className="input-md input-grad round form-control"
+                        placeholder="Enter your job title"
+                        required
+                        aria-required="true"
+                      />
+                    </div>
+                  </div>
+                  {/* End Job Title */}
+                </div>
+              </div>
               {/* Message */}
               <div className="form-group">
                 <label htmlFor="message">Message</label>
@@ -99,7 +137,7 @@ export default function Contact() {
                     id="message"
                     className="input-md input-grad round form-control"
                     style={{ height: 101 }}
-                    placeholder="Enter your message"
+                    placeholder="Tell us about your hiring needs"
                     defaultValue={""}
                   />
                 </div>
@@ -124,7 +162,7 @@ export default function Contact() {
                       id="submit_btn"
                       aria-controls="result"
                     >
-                      Send Message
+                      Get Started
                     </button>
                   </div>
                   {/* End Send Button */}

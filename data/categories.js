@@ -1,7 +1,7 @@
 export const categories = [
-  { id: 1, name: "Branding", count: 7 },
-  { id: 2, name: "Design", count: 15 },
-  { id: 3, name: "Development", count: 3 },
-  { id: 4, name: "Photography", count: 5 },
-  { id: 5, name: "Other", count: 1 },
+  { id: 1, name: "AI & Technology", count: 12 },
+  { id: 2, name: "Hiring Best Practices", count: 18 },
+  { id: 3, name: "Case Studies", count: 8 },
+  { id: 4, name: "Industry Insights", count: 15 },
+  { id: 5, name: "Remote Hiring", count: 6 },
 ];

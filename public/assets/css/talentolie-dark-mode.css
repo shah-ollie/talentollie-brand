@@ -1,0 +1,124 @@
+/* TalentOllie Dark Mode Overrides */
+
+/* Ensure proper dark mode application */
+.theme-gradient.dark-mode,
+.theme-gradient .dark-mode {
+  --color-primary: #667eea;
+  --color-secondary: #764ba2;
+  --color-text: #e2e8f0;
+  --color-text-gray: #a0aec0;
+  --color-bg-dark-1: #1a202c;
+  --color-bg-dark-2: #2d3748;
+}
+
+/* Dark mode background fixes */
+.dark-mode .bg-gradient-gray-light-1 {
+  background: var(--color-bg-dark-1) !important;
+}
+
+.dark-mode .bg-gradient-gray-light-2 {
+  background: var(--color-bg-dark-2) !important;
+}
+
+/* Dark mode text color fixes */
+.dark-mode .text-gray {
+  color: var(--color-text-gray) !important;
+}
+
+.dark-mode .section-title,
+.dark-mode .section-descr,
+.dark-mode .hs-title-1,
+.dark-mode h1, 
+.dark-mode h2, 
+.dark-mode h3, 
+.dark-mode h4, 
+.dark-mode h5, 
+.dark-mode h6 {
+  color: var(--color-text) !important;
+}
+
+/* Dark mode navigation fixes */
+.dark-mode .main-nav.transparent:not(.body-scrolled) .inner-nav a {
+  color: #fff !important;
+}
+
+.dark-mode .main-nav.body-scrolled .inner-nav a,
+.dark-mode .main-nav:not(.transparent) .inner-nav a {
+  color: var(--color-text) !important;
+}
+
+/* Dark mode button fixes */
+.dark-mode .btn-mod.btn-border-grad {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.dark-mode .btn-mod.btn-border-grad:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Dark mode footer fixes */
+.dark-mode .footer.bg-dark-1 {
+  background-color: #0f1419 !important;
+}
+
+/* Dark mode card and box shadows */
+.dark-mode .box-shadow {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark mode form inputs */
+.dark-mode .form-control,
+.dark-mode .input-md {
+  background-color: var(--color-bg-dark-2);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-text);
+}
+
+.dark-mode .form-control:focus,
+.dark-mode .input-md:focus {
+  border-color: var(--color-primary);
+  background-color: var(--color-bg-dark-2);
+  color: var(--color-text);
+}
+
+/* Dark mode progress bars */
+.dark-mode .progress {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Dark mode testimonials */
+.dark-mode .testimonials-5-item {
+  background-color: var(--color-bg-dark-2);
+}
+
+/* Dark mode blog items */
+.dark-mode .post-prev-3-container {
+  background-color: var(--color-bg-dark-2);
+}
+
+/* Ensure theme switcher is visible */
+.theme-toggle-wrapper {
+  z-index: 1000;
+  position: relative;
+}
+
+/* Fix for gradient overlays in dark mode */
+.dark-mode .bg-gradient-primary-1 {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+/* Fix section backgrounds */
+.dark-mode section:not(.bg-dark-1):not(.bg-dark-2):not(.light-content) {
+  background-color: var(--color-bg-dark-1);
+  color: var(--color-text);
+}
+
+/* Fix light content sections */
+.dark-mode .light-content {
+  color: #fff !important;
+}
+
+.dark-mode .light-content .text-gray {
+  color: rgba(255, 255, 255, 0.7) !important;
+}

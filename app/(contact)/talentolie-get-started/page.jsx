@@ -3,25 +3,27 @@ import Map from "@/components/common/Map";
 import Footer7 from "@/components/footers/Footer7";
 import Header7 from "@/components/headers/Header7";
 import Contact from "@/components/homes/home-7/Contact";
+import GradientPageWrapper from "@/components/pages/GradientPageWrapper";
 
-import { gradientMultipage } from "@/data/menu";
+import { gradientMultipage, gradientMultipageDark } from "@/data/menu";
 import Image from "next/image";
 import Link from "next/link";
 const onePage = false;
-const dark = false;
 export const metadata = {
   title:
-    "Gradient Contact || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Get Started - TalentOllie | Transform Your Hiring Process",
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Ready to hire smarter? Contact TalentOllie for a personalized demo and see how AI-powered hiring can transform your recruitment.",
 };
 export default function GradientContactPage() {
   return (
-    <>
+    <GradientPageWrapper>
+      {(dark) => (
+        <>
       <div className="theme-gradient">
         <div className="page" id="top">
           <nav className="main-nav transparent stick-fixed wow-menubar wch-unset">
-            <Header7 links={gradientMultipage} />
+            <Header7 links={dark ? gradientMultipageDark : gradientMultipage} />
           </nav>
           <main id="main">
             <section className="page-section bg-gradient-gray-light-1 bg-scroll overflow-hidden">
@@ -41,14 +43,14 @@ export default function GradientContactPage() {
                       className="hs-title-1 mb-10 wow fadeInUpShort"
                       data-wow-duration="0.75s"
                     >
-                      Contact Us
+                      Get Started
                     </h1>
 
                     <p
                       className="section-descr mb-0 wow fadeIn"
                       data-wow-delay="0.2s"
                     >
-                      Reach out and let's bring your vision to life.
+                      Ready to transform your hiring? Let's chat about your needs.
                     </p>
                   </div>
                 </div>
@@ -77,11 +79,10 @@ export default function GradientContactPage() {
                     </h3>
 
                     <p className="text-gray mb-0">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                      Nam pulvinar vitae neque et porttitor. Integer non dapibus
-                      diam, ac eleifend lectus lorem ipsum. In maximus ligula
-                      semper metus pellentesque mattis. Maecenas volutpat, diam
-                      enim sagittis quam.
+                      Have questions about TalentOllie? We've got answers. From pricing 
+                      to implementation, security to integration, find out everything 
+                      you need to know about transforming your hiring process with 
+                      AI-powered talent intelligence.
                     </p>
                   </div>
 
@@ -108,5 +109,7 @@ export default function GradientContactPage() {
         </div>{" "}
       </div>
     </>
+      )}
+    </GradientPageWrapper>
   );
 }

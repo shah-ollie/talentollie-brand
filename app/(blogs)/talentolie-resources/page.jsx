@@ -5,27 +5,29 @@ import Form4 from "@/components/newsletterForms/Form4";
 import { archiveLinks } from "@/data/archeve";
 import { blogs13 } from "@/data/blogs";
 import { categories } from "@/data/categories";
+import GradientPageWrapper from "@/components/pages/GradientPageWrapper";
 
-import { gradientMultipage } from "@/data/menu";
+import { gradientMultipage, gradientMultipageDark } from "@/data/menu";
 import { tags } from "@/data/tags";
 import Image from "next/image";
 import Link from "next/link";
 
 const onePage = false;
-const dark = false;
 export const metadata = {
   title:
-    "Gradient Blogs || Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Resources & Insights - TalentOllie | Hiring Best Practices & Tips",
   description:
-    "Resonance &mdash; One & Multi Page React Nextjs Creative Template",
+    "Stay updated with the latest hiring trends, AI insights, and best practices. Learn how to build better teams with TalentOllie's expert resources.",
 };
 export default function GradientBlogPage() {
   return (
-    <>
+    <GradientPageWrapper>
+      {(dark) => (
+        <>
       <div className="theme-gradient">
         <div className="page" id="top">
           <nav className="main-nav transparent stick-fixed wow-menubar wch-unset">
-            <Header7 links={gradientMultipage} />
+            <Header7 links={dark ? gradientMultipageDark : gradientMultipage} />
           </nav>
           <main id="main">
             <section className="page-section bg-gradient-gray-light-1 bg-scroll overflow-hidden">
@@ -45,14 +47,14 @@ export default function GradientBlogPage() {
                       className="hs-title-1 mb-10 wow fadeInUpShort"
                       data-wow-duration="0.75s"
                     >
-                      Portfolio
+                      Resources & Insights
                     </h1>
 
                     <p
                       className="section-descr mb-0 wow fadeIn"
                       data-wow-delay="0.2s"
                     >
-                      Explore captivating web design solutions.
+                      Expert guidance for smarter hiring decisions.
                     </p>
                   </div>
                 </div>
@@ -71,7 +73,7 @@ export default function GradientBlogPage() {
                       >
                         <div className="post-prev-3-container d-block d-sm-flex">
                           <div className="post-prev-3-img">
-                            <Link href={`/gradient-blog-single/${elm.id}`}>
+                            <Link href={`/talentolie-blog-single${dark ? "-dark" : ""}/${elm.id}`}>
                               <Image
                                 src={elm.imgSrc}
                                 width={400}
@@ -82,7 +84,7 @@ export default function GradientBlogPage() {
                           </div>
                           <div className="post-prev-3-intro">
                             <h4 className="post-prev-3-title">
-                              <Link href={`/gradient-blog-single/${elm.id}`}>
+                              <Link href={`/talentolie-blog-single${dark ? "-dark" : ""}/${elm.id}`}>
                                 {elm.title}
                               </Link>
                             </h4>
@@ -212,5 +214,7 @@ export default function GradientBlogPage() {
         </div>{" "}
       </div>
     </>
+      )}
+    </GradientPageWrapper>
   );
 }

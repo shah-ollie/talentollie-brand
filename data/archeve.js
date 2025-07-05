@@ -1,5 +1,5 @@
 export const archiveLinks = [
-  { id: 1, date: "February 2021" },
-  { id: 2, date: "January 2021" },
-  { id: 3, date: "December 2020" },
+  { id: 1, date: "November 2024" },
+  { id: 2, date: "October 2024" },
+  { id: 3, date: "September 2024" },
 ];

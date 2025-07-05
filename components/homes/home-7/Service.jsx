@@ -1,21 +1,22 @@
 import React from "react";
 import Image from "next/image";
+
 export default function Service() {
   return (
     <div className="container position-relative">
       <div className="row">
         <div className="col-lg-8 offset-lg-2 text-center">
           <h2 className="section-caption-gradient mb-20 mb-xs-10">
-            Our Services
+            AI-Powered Features
           </h2>
           <div className="section-line-gradient mx-auto mb-20" />
           <h3 className="section-title mb-40 mb-sm-30">
-            We provide the best design solutions for our clients.
+            Intelligent tools that transform how you hire
           </h3>
           <p className="text-gray mb-80 mb-sm-60">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
-            ipsum suspendisse ultrices gravida phasellus vitae pharetra ligula.
+            Our suite of AI-powered features works seamlessly together to create 
+            a hiring experience that's faster, smarter, and more human than ever before. 
+            Each tool is designed to save time while improving the quality of your hires.
           </p>
         </div>
       </div>
@@ -32,10 +33,9 @@ export default function Service() {
                 aria-selected="true"
                 data-bs-toggle="tab"
               >
-                <h4 className="services-7-title">Branding</h4>
+                <h4 className="services-7-title">AI Job Description Generator</h4>
                 <div className="services-7-text">
-                  Mauris porttitor ante ut cursus proin purus, semper et risus
-                  at dignissi.
+                  Create compelling job posts in seconds using our framework-based AI that attracts the right talent
                 </div>
                 <div className="services-7-arrow">
                   <i className="mi-arrow-right size-24" />
@@ -50,10 +50,9 @@ export default function Service() {
                 aria-selected="false"
                 data-bs-toggle="tab"
               >
-                <h4 className="services-7-title">UI/UX Design</h4>
+                <h4 className="services-7-title">Smart TalkBot Screening</h4>
                 <div className="services-7-text">
-                  Sell ut lacus a sem varius dictum sed eget augue. Nullam vitae
-                  tristique libero.
+                  24/7 AI phone screening that conducts natural conversations with candidates at scale
                 </div>
                 <div className="services-7-arrow">
                   <i className="mi-arrow-right size-24" />
@@ -68,10 +67,9 @@ export default function Service() {
                 aria-selected="false"
                 data-bs-toggle="tab"
               >
-                <h4 className="services-7-title">Web Development</h4>
+                <h4 className="services-7-title">Intelligent Assessments</h4>
                 <div className="services-7-text">
-                  Pellentesque enim nisi, porta quis orci eu, vulputate lorem
-                  ipsum eleifend tortor.
+                  Role-specific technical and aptitude assessments that predict performance with 85% accuracy
                 </div>
                 <div className="services-7-arrow">
                   <i className="mi-arrow-right size-24" />
@@ -86,10 +84,26 @@ export default function Service() {
                 aria-selected="false"
                 data-bs-toggle="tab"
               >
-                <h4 className="services-7-title">Marketing</h4>
+                <h4 className="services-7-title">Behavioral AI Analysis</h4>
                 <div className="services-7-text">
-                  Orsi varius natoque penatibus et magnis dis parturient montes,
-                  ridiculus mus.
+                  Deep behavioral insights from every interaction to ensure culture fit and long-term success
+                </div>
+                <div className="services-7-arrow">
+                  <i className="mi-arrow-right size-24" />
+                </div>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#services-item-5a"
+                aria-controls="services-item-5a"
+                role="tab"
+                aria-selected="false"
+                data-bs-toggle="tab"
+              >
+                <h4 className="services-7-title">Conversational Apply</h4>
+                <div className="services-7-text">
+                  No more boring forms – candidates chat their way through applications with our AI assistant
                 </div>
                 <div className="services-7-arrow">
                   <i className="mi-arrow-right size-24" />
@@ -114,27 +128,11 @@ export default function Service() {
                     src="/assets/images/demo-gradient/services/service-1.png"
                     width={1000}
                     height={790}
-                    alt="Image Description"
+                    alt="AI Job Description Generator"
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
-                  Illustration by{" "}
-                  <a
-                    href="https://icons8.com/illustrations/author/CkHJmwURlxnt"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Olha Khomich{" "}
-                  </a>
-                  from{" "}
-                  <a
-                    href="https://icons8.com/illustrations"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Ouch
-                  </a>
-                  !
+                  <strong>Key Benefits:</strong> 90% time savings • SEO-optimized • Inclusive language • Brand-aligned tone
                 </div>
               </div>
             </div>
@@ -149,29 +147,13 @@ export default function Service() {
                 <div className="services-7-image">
                   <Image
                     src="/assets/images/demo-gradient/services/service-2.png"
-                    alt="Image Description"
+                    alt="Smart TalkBot Screening"
                     width={1000}
                     height={790}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
-                  Illustration by{" "}
-                  <a
-                    href="https://icons8.com/illustrations/author/CkHJmwURlxnt"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Olha Khomich{" "}
-                  </a>
-                  from{" "}
-                  <a
-                    href="https://icons8.com/illustrations"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Ouch
-                  </a>
-                  !
+                  <strong>Key Benefits:</strong> 24/7 availability • Natural conversations • Automated scheduling • Instant feedback
                 </div>
               </div>
             </div>
@@ -186,29 +168,13 @@ export default function Service() {
                 <div className="services-7-image">
                   <Image
                     src="/assets/images/demo-gradient/services/service-3.png"
-                    alt="Image Description"
+                    alt="Intelligent Assessments"
                     width={1000}
                     height={790}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
-                  Illustration by{" "}
-                  <a
-                    href="https://icons8.com/illustrations/author/CkHJmwURlxnt"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Olha Khomich{" "}
-                  </a>
-                  from{" "}
-                  <a
-                    href="https://icons8.com/illustrations"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Ouch
-                  </a>
-                  !
+                  <strong>Key Benefits:</strong> Role-specific testing • Auto-grading • Cheating detection • Detailed reports
                 </div>
               </div>
             </div>
@@ -223,29 +189,34 @@ export default function Service() {
                 <div className="services-7-image">
                   <Image
                     src="/assets/images/demo-gradient/services/service-4.png"
-                    alt="Image Description"
+                    alt="Behavioral AI Analysis"
                     width={1000}
                     height={790}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
-                  Illustration by{" "}
-                  <a
-                    href="https://icons8.com/illustrations/author/CkHJmwURlxnt"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Olha Khomich{" "}
-                  </a>
-                  from{" "}
-                  <a
-                    href="https://icons8.com/illustrations"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    Ouch
-                  </a>
-                  !
+                  <strong>Key Benefits:</strong> Culture fit analysis • Personality insights • Team dynamics prediction • Bias-free evaluation
+                </div>
+              </div>
+            </div>
+            {/* End Tab Image */}
+            {/* Tab Image */}
+            <div
+              className="tab-pane show fade"
+              id="services-item-5a"
+              role="tabpanel"
+            >
+              <div className="services-7-content">
+                <div className="services-7-image">
+                  <Image
+                    src="/assets/images/demo-gradient/services/service-1.png"
+                    alt="Conversational Apply"
+                    width={1000}
+                    height={790}
+                  />
+                </div>
+                <div className="small text-gray text-center mt-3">
+                  <strong>Key Benefits:</strong> 3x higher completion rate • Mobile-friendly • Personalized experience • Real-time validation
                 </div>
               </div>
             </div>

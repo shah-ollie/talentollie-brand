@@ -28,27 +28,27 @@ export const faqs = [
 export const faqDataMain = [
   {
     id: 1,
-    question: "What do you mean by an End Product?",
+    question: "How does TalentOllie differ from traditional ATS systems?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vehicula porttitor rutrum. Ut laoreet sodales rutrum. Ut eget tristique nibh. Cras mattis est eget lacus dignissim, non consectetur velit pellentesque. Ut sit amet placerat eros, id gravida arcu. Sed felis purus, tempor ac vestibulum nec, consectetur at purus.",
+      "Unlike traditional ATS systems that just track applications, TalentOllie uses AI to actively improve your hiring outcomes. Our platform predicts candidate success, automates screening, provides behavioral insights, and ensures a great candidate experience. Think of it as having a team of expert recruiters working 24/7 alongside your hiring team.",
   },
   {
     id: 2,
-    question: "Where do I find my Purchase or License code?",
+    question: "How long does it take to implement TalentOllie?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vehicula porttitor rutrum. Ut laoreet sodales rutrum. Ut eget tristique nibh. Cras mattis est eget lacus dignissim, non consectetur velit pellentesque. Ut sit amet placerat eros, id gravida arcu. Sed felis purus, tempor ac vestibulum nec, consectetur at purus.",
+      "Most teams are up and running within 24 hours. Our onboarding process includes importing your existing data, configuring your hiring workflows, and training your team. We provide white-glove support during implementation, and our AI learns from your hiring patterns to deliver personalized recommendations from day one.",
   },
   {
     id: 3,
-    question: "Do I need to buy a licence for each site?",
+    question: "Is my candidate data secure?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vehicula porttitor rutrum. Ut laoreet sodales rutrum. Ut eget tristique nibh. Cras mattis est eget lacus dignissim, non consectetur velit pellentesque. Ut sit amet placerat eros, id gravida arcu. Sed felis purus, tempor ac vestibulum nec, consectetur at purus.",
+      "Absolutely. TalentOllie is SOC 2 Type II certified and GDPR compliant. We use bank-level encryption for all data in transit and at rest. Your candidate information never leaves our secure infrastructure, and we maintain strict access controls. We also provide detailed audit logs and comply with all major privacy regulations.",
   },
   {
     id: 4,
-    question: "Is my license transferable?",
+    question: "What's included in the pricing?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vehicula porttitor rutrum. Ut laoreet sodales rutrum. Ut eget tristique nibh. Cras mattis est eget lacus dignissim, non consectetur velit pellentesque. Ut sit amet placerat eros, id gravida arcu. Sed felis purus, tempor ac vestibulum nec, consectetur at purus.",
+      "Our transparent pricing includes unlimited users, all AI features, integrations, analytics, and support. No hidden fees or surprise charges. We offer monthly and annual plans, with discounts for annual commitments. Every plan includes a 14-day free trial so you can experience the full platform before committing.",
   },
 ];
 export const faqs3 = [

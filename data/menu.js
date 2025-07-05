@@ -75,20 +75,20 @@ export const modernOnepage = [
 ];
 
 export const gradientMultipage = [
-  { href: "/gradient-multi-page", text: "Home", active: true },
-  { href: "/gradient-about", text: "About", active: false },
-  { href: "/gradient-services", text: "Services", active: false },
-  { href: "/gradient-portfolio", text: "Portfolio", active: false },
-  { href: "/gradient-blog", text: "Blog", active: false },
-  { href: "/gradient-contact", text: "Contact", active: false },
+  { href: "/", text: "Home", active: true },
+  { href: "/talentolie-about", text: "About", active: false },
+  { href: "/talentolie-features", text: "Features", active: false },
+  { href: "/talentolie-dashboard", text: "Dashboard", active: false },
+  { href: "/talentolie-resources", text: "Resources", active: false },
+  { href: "/talentolie-get-started", text: "Get Started", active: false },
 ];
 export const gradientMultipageDark = [
-  { href: "/gradient-multi-page-dark", text: "Home", active: true },
-  { href: "/gradient-about-dark", text: "About", active: false },
-  { href: "/gradient-services-dark", text: "Services", active: false },
-  { href: "/gradient-portfolio-dark", text: "Portfolio", active: false },
-  { href: "/gradient-blog-dark", text: "Blog", active: false },
-  { href: "/gradient-contact-dark", text: "Contact", active: false },
+  { href: "/", text: "Home", active: true },
+  { href: "/talentolie-about-dark", text: "About", active: false },
+  { href: "/talentolie-features-dark", text: "Features", active: false },
+  { href: "/talentolie-dashboard-dark", text: "Dashboard", active: false },
+  { href: "/talentolie-resources-dark", text: "Resources", active: false },
+  { href: "/talentolie-get-started-dark", text: "Get Started", active: false },
 ];
 
 export const gradientOnePage = [

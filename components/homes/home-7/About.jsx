@@ -8,11 +8,11 @@ export default function About() {
           <div className="col-lg-8 offset-lg-2 text-center">
             <div className="wow fadeInUp">
               <h2 className="section-caption-gradient mb-20 mb-xs-10">
-                About Studio
+                About TalentOllie
               </h2>
               <div className="section-line-gradient mx-auto mb-20" />
               <h3 className="section-title mb-40 mb-sm-30">
-                The best way to create stanning layouts for your website.
+                Built with Love, Powered by Intelligence
               </h3>
             </div>
             <div className="row text-start text-gray mb-80 mb-sm-60">
@@ -20,21 +20,57 @@ export default function About() {
                 className="col-md-6 mb-sm-20 wow linesAnimInLong"
                 data-splitting="lines"
               >
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. In
-                maximus ligula semper metus pellentesque mattis. Maecenas
-                volutpat, diam enim sagittis quam, id porta quam. Sed id dolor
-                consectetur fermentum nibh volutpat.
+                Just like my loyal Beagle, Ollie, who never gives up on finding 
+                the perfect stick, TalentOllie never stops until you find your 
+                perfect candidate. Born from a love of both technology and the 
+                unwavering loyalty of man's best friend.
               </div>
               <div
                 className="col-md-6 wow linesAnimInLong"
                 data-splitting="lines"
               >
-                Etiam sit amet fringilla lacus. Pellentesque suscipit ante
-                ullamcorper pulvinar neque porttitor integer lectus. Praesent
-                sed nisi eleifend, fermentum orcilorem amet, iaculis libero
-                lorem. Donec vel ultricies purus lorem ipsum sit amet.
+                We combine proven hiring methodologies with cutting-edge AI to 
+                make hiring as reliable and joyful as a dog's loyalty. Our mission 
+                is simple: making every hire the right hire, while creating an 
+                experience that candidates actually enjoy.
               </div>
             </div>
+            
+            {/* Core Values */}
+            <div className="row mt-80 mt-sm-60">
+              <div className="col-12 text-center mb-40">
+                <h4 className="section-descr gradient-text fw-bold mb-0">Our Core Values</h4>
+              </div>
+              <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.1s">
+                <div className="feature-icon-gradient mb-20">
+                  <i className="mi-favorite size-40"></i>
+                </div>
+                <h5 className="feature-title">Loyalty</h5>
+                <p className="text-gray">We're committed to your long-term hiring success</p>
+              </div>
+              <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.2s">
+                <div className="feature-icon-gradient mb-20">
+                  <i className="mi-lightbulb size-40"></i>
+                </div>
+                <h5 className="feature-title">Intelligence</h5>
+                <p className="text-gray">Smart AI that learns and improves with every hire</p>
+              </div>
+              <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.3s">
+                <div className="feature-icon-gradient mb-20">
+                  <i className="mi-loop size-40"></i>
+                </div>
+                <h5 className="feature-title">Persistence</h5>
+                <p className="text-gray">Never giving up until we find your perfect match</p>
+              </div>
+              <div className="col-md-3 col-sm-6 text-center wow fadeInUp" data-wow-delay="0.4s">
+                <div className="feature-icon-gradient mb-20">
+                  <i className="mi-face size-40"></i>
+                </div>
+                <h5 className="feature-title">Joy</h5>
+                <p className="text-gray">Making hiring a delightful experience for everyone</p>
+              </div>
+            </div>
+            
           </div>
         </div>
       </div>

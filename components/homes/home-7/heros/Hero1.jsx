@@ -17,7 +17,7 @@ export default function Hero1() {
             <div className="col-lg-6 d-flex align-items-center mb-md-60 mb-sm-40">
               <div className="w-100 text-center text-lg-start">
                 <h1 className="hs-title-1 mb-40 mb-sm-20 wow fadeInUp">
-                  The Resonance Website Template
+                  Transform Your Hiring with AI-Powered Talent Intelligence
                 </h1>
                 <div className="row">
                   <div className="col-lg-10">
@@ -25,9 +25,9 @@ export default function Hero1() {
                       className="section-descr mb-50 mb-sm-40 wow fadeInUp"
                       data-wow-delay="0.15s"
                     >
-                      Resonance is a full-service studio creating beautiful
-                      digital experiences. We are an awards-winning team
-                      specializing in design and engineering.
+                      TalentOllie combines proven hiring frameworks with cutting-edge AI 
+                      to help you find, assess, and hire top talent 90% faster. 
+                      Experience the future of intelligent recruitment.
                     </p>
                   </div>
                 </div>
@@ -41,7 +41,7 @@ export default function Hero1() {
                     className="btn btn-mod btn-grad btn-large btn-round mb-xs-10"
                     data-btn-animate="y"
                   >
-                    Start a project
+                    Start Your Free Trial
                   </a>
                   <a
                     href="#about"
@@ -49,7 +49,7 @@ export default function Hero1() {
                     data-link-animate="y"
                   >
                     <span className="link-strong link-strong-unhovered">
-                      Learn more{" "}
+                      See How It Works{" "}
                       <i
                         className="mi-arrow-right size-24"
                         aria-hidden="true"
@@ -59,7 +59,7 @@ export default function Hero1() {
                       className="link-strong link-strong-hovered"
                       aria-hidden="true"
                     >
-                      Learn more{" "}
+                      See How It Works{" "}
                       <i
                         className="mi-arrow-right size-24"
                         aria-hidden="true"
@@ -67,6 +67,33 @@ export default function Hero1() {
                     </span>
                   </a>
                 </div>
+                
+                {/* Trust Indicators */}
+                <div className="row mt-50 mt-sm-40">
+                  <div className="col-12">
+                    <div className="d-flex flex-wrap align-items-center gap-4">
+                      <div className="wow fadeInUp" data-wow-delay="0.4s">
+                        <div className="d-flex align-items-center">
+                          <div className="hs-stat-number gradient-text display-6 fw-bold me-2">90%</div>
+                          <div className="hs-stat-descr small text-gray">Faster<br/>Hiring</div>
+                        </div>
+                      </div>
+                      <div className="wow fadeInUp" data-wow-delay="0.5s">
+                        <div className="d-flex align-items-center">
+                          <div className="hs-stat-number gradient-text display-6 fw-bold me-2">75%</div>
+                          <div className="hs-stat-descr small text-gray">Less<br/>Bad Hires</div>
+                        </div>
+                      </div>
+                      <div className="wow fadeInUp" data-wow-delay="0.6s">
+                        <div className="d-flex align-items-center">
+                          <div className="hs-stat-number gradient-text display-6 fw-bold me-2">4.8x</div>
+                          <div className="hs-stat-descr small text-gray">Better<br/>Experience</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
               </div>
             </div>
             {/* End Home Section Text */}

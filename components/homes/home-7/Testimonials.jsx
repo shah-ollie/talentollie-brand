@@ -1,8 +1,47 @@
 "use client";
-import { testimonials3 } from "@/data/testimonials";
 import { Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Image from "next/image";
+
+const b2bTestimonials = [
+  {
+    text: "TalentOllie reduced our time-to-hire from 45 days to just 12 days. The AI screening saves us countless hours and the quality of candidates has improved dramatically.",
+    author: "Sarah Chen",
+    role: "VP of People, TechScale Inc.",
+    imgSrc: "/assets/images/demo-gradient/user-1.jpg",
+  },
+  {
+    text: "The conversational application process increased our completion rate by 3x. Candidates love it, and we get better information than traditional forms ever provided.",
+    author: "Michael Rodriguez",
+    role: "HR Director, FinanceFlow",
+    imgSrc: "/assets/images/demo-gradient/user-2.jpg",
+  },
+  {
+    text: "We've reduced bad hires by 75% since implementing TalentOllie. The behavioral assessments are incredibly accurate at predicting culture fit and performance.",
+    author: "Emma Thompson",
+    role: "Chief People Officer, RetailNext",
+    imgSrc: "/assets/images/demo-gradient/user-3.jpg",
+  },
+  {
+    text: "The AI TalkBot handles 80% of our initial screenings, allowing our recruiters to focus on high-value activities. It's been a game-changer for our team.",
+    author: "David Park",
+    role: "Talent Acquisition Lead, CloudFirst",
+    imgSrc: "/assets/images/demo-gradient/user-1.jpg",
+  },
+  {
+    text: "TalentOllie's framework ensures we never miss important criteria. The smart scorecard feature alone has improved our hiring success rate by 60%.",
+    author: "Jessica Williams",
+    role: "Head of Recruitment, HealthTech Pro",
+    imgSrc: "/assets/images/demo-gradient/user-2.jpg",
+  },
+  {
+    text: "The KPI dashboard gives us insights we never had before. We can now make data-driven decisions about our hiring process and see real ROI from our efforts.",
+    author: "Robert Zhang",
+    role: "CEO, StartupVentures",
+    imgSrc: "/assets/images/demo-gradient/user-3.jpg",
+  },
+];
+
 export default function Testimonials() {
   return (
     <div className="container position-relative">
@@ -13,8 +52,8 @@ export default function Testimonials() {
           </h2>
           <div className="section-line-gradient mx-auto mb-20" />
           <h3 className="section-title mb-80 mb-sm-60">
-            Resonance template is trusted by
-            <span className="mark-decoration-4">10,000</span>+ customers.
+            TalentOllie is trusted by
+            <span className="mark-decoration-4">500+</span> forward-thinking companies
           </h3>
         </div>
       </div>
@@ -50,7 +89,7 @@ export default function Testimonials() {
         }}
       >
         {/* Team item */}
-        {testimonials3.map((elm, i) => (
+        {b2bTestimonials.map((elm, i) => (
           <SwiperSlide className="owl-item" key={i}>
             <div className="testimonials-3-item testimonials-grad">
               <div className="testimonials-3-icon">
@@ -64,7 +103,7 @@ export default function Testimonials() {
                       width={44}
                       height={44}
                       src={elm.imgSrc}
-                      alt="Image description is here"
+                      alt={`${elm.author} testimonial`}
                     />
                   </div>
                   <div className="overflow-hidden">
