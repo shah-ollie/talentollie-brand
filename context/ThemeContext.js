@@ -24,8 +24,21 @@ export const ThemeProvider = ({ children }) => {
 
   const toggleTheme = () => {
     const newTheme = theme === 'light' ? 'dark' : 'light';
+    
+    // Ensure navigation remains visible during theme switch
+    const mainNav = document.querySelector('.main-nav');
+    if (mainNav) {
+      mainNav.style.opacity = '1';
+      mainNav.style.visibility = 'visible';
+    }
+    
     setTheme(newTheme);
     localStorage.setItem('theme', newTheme);
+    
+    // Force a small delay to ensure DOM updates properly
+    setTimeout(() => {
+      window.dispatchEvent(new Event('themeChanged'));
+    }, 10);
   };
 
   const value = {

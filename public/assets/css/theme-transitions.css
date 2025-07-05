@@ -4,10 +4,28 @@
               color 0.3s ease, 
               border-color 0.3s ease,
               background 0.3s ease,
-              opacity 0.3s ease,
               box-shadow 0.3s ease,
               fill 0.3s ease,
               stroke 0.3s ease;
+}
+
+/* IMPORTANT: Exclude navigation from opacity transitions to prevent visibility issues */
+.theme-gradient .main-nav,
+.theme-gradient .main-nav *,
+.theme-gradient .main-nav-sub,
+.theme-gradient .main-nav-sub * {
+  transition: background-color 0.3s ease, 
+              color 0.3s ease, 
+              border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              transform 0.3s ease !important;
+  /* Explicitly NO opacity transition for navigation */
+}
+
+/* Ensure navigation is always visible */
+.theme-gradient .main-nav {
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 /* Prevent image transitions */
@@ -78,4 +96,32 @@
 
 .theme-gradient::-webkit-scrollbar-thumb {
   transition: background-color 0.3s ease;
+}
+
+/* Fix for navigation visibility in both light and dark modes */
+.theme-gradient .main-nav.transparent:not(.body-scrolled) {
+  background: transparent !important;
+}
+
+.theme-gradient .main-nav.body-scrolled,
+.theme-gradient .main-nav:not(.transparent) {
+  background: rgba(255, 255, 255, 0.98) !important;
+}
+
+.theme-gradient .dark-mode .main-nav.body-scrolled,
+.theme-gradient .dark-mode .main-nav:not(.transparent) {
+  background: rgba(47, 55, 73, 0.98) !important;
+}
+
+/* Ensure navigation content is always visible */
+.theme-gradient .main-nav .main-nav-sub,
+.theme-gradient .main-nav .main-nav-sub * {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Prevent any display none on navigation during transitions */
+.theme-gradient .main-nav,
+.theme-gradient .main-nav .desktop-nav {
+  display: block !important;
 }

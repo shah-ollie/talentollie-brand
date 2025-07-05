@@ -15,21 +15,60 @@ export default function GradientMultiPage() {
   const isDark = theme === 'dark';
 
   useEffect(() => {
-    // Re-initialize header classes when theme changes
+    // Fix navigation visibility when theme changes
     const mainNav = document.querySelector(".main-nav");
+    const navContainer = document.querySelector(".main-nav-sub");
+    
     if (mainNav) {
-      // Remove all existing classes
+      // Temporarily disable transitions to prevent visibility issues
+      mainNav.style.transition = 'none';
+      mainNav.style.opacity = '1';
+      mainNav.style.visibility = 'visible';
+      
+      // Force display to ensure navigation is visible
+      mainNav.style.display = 'block';
+      
+      // Remove conflicting classes
       mainNav.classList.remove("js-transparent", "js-no-transparent-white", "small-height", "bg-dark-1", "light-content");
       
-      // Add appropriate classes based on theme
+      // Apply theme-specific classes
+      if (isDark) {
+        mainNav.classList.add("dark", "dark-mode");
+      } else {
+        mainNav.classList.remove("dark", "dark-mode");
+      }
+      
+      // Re-apply transparent class if at top of page
+      if (window.scrollY === 0) {
+        mainNav.classList.add("transparent");
+      }
+      
+      // Re-initialize header behavior
       if (mainNav.classList.contains("transparent")) {
         mainNav.classList.add("js-transparent");
       } else if (!isDark) {
         mainNav.classList.add("js-no-transparent-white");
       }
       
-      // Trigger header check
-      headerChangeOnScroll();
+      // Force a reflow to ensure styles are applied
+      void mainNav.offsetHeight;
+      
+      // Re-enable transitions after a short delay
+      setTimeout(() => {
+        mainNav.style.transition = '';
+        mainNav.style.opacity = '';
+        mainNav.style.visibility = '';
+        mainNav.style.display = '';
+        
+        // Trigger header check
+        headerChangeOnScroll();
+      }, 50);
+    }
+    
+    // Also ensure the navigation container is visible
+    if (navContainer) {
+      navContainer.style.opacity = '1';
+      navContainer.style.visibility = 'visible';
     }
   }, [theme, isDark]);
 
