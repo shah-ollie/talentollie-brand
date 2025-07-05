@@ -98,3 +98,13 @@ a {
 html {
   scroll-behavior: smooth !important;
 }
+
+/* Fix for TalentOllie logo width constraint */
+.nav-logo-wrap .logo {
+  max-width: none !important; /* Remove the 188px constraint */
+}
+
+/* Ensure logo image displays at correct size - remove auto overrides */
+.nav-logo-wrap .logo img {
+  max-height: 100%;
+}

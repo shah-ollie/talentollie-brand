@@ -15,16 +15,16 @@ export default function Header7({ links }) {
         <a href="#top" className="logo">
           <Image
             src="/assets/images/demo-gradient/logo-dark.png"
-            alt="Your Company Logo"
-            width={95}
-            height={40}
+            alt="TalentOllie Logo"
+            width={180}
+            height={60}
             className="light-mode-logo"
           />
           <Image
             src="/assets/images/demo-gradient/logo-white.png"
-            alt="Your Company Logo"
-            width={95}
-            height={40}
+            alt="TalentOllie Logo"
+            width={180}
+            height={60}
             className="dark-mode-logo"
           />
         </a>
