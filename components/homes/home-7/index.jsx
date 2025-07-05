@@ -40,7 +40,7 @@ export default function Home7({ onePage = false, dark = false }) {
             className={`page-section bg-dark-1 bg-dark-alpha-80 bg-scroll light-content round-large overflow-hidden`}
             style={{
               backgroundImage:
-                "url(/assets/images/demo-gradient/section-bg-1.jpg)",
+                "url(/assets/images/alpha-framework.png)",
             }}
           >
             <div className="container position-relative">

@@ -6,18 +6,128 @@ This document provides an exhaustive design system that can be used to replicate
 ---
 
 ## Table of Contents
-1. [Color System](#1-color-system)
-2. [Typography](#2-typography)
-3. [Spacing & Layout](#3-spacing--layout)
-4. [Components](#4-components)
-5. [Forms & Inputs](#5-forms--inputs)
-6. [Effects & Animations](#6-effects--animations)
-7. [Dark Mode](#7-dark-mode)
-8. [Implementation Examples](#8-implementation-examples)
+1. [Logo Design System](#1-logo-design-system)
+2. [Color System](#2-color-system)
+3. [Light Mode vs Dark Mode](#3-light-mode-vs-dark-mode)
+4. [Typography](#4-typography)
+5. [Spacing & Layout](#5-spacing--layout)
+6. [Components](#6-components)
+7. [Forms & Inputs](#7-forms--inputs)
+8. [Effects & Animations](#8-effects--animations)
+9. [Implementation Examples](#9-implementation-examples)
 
 ---
 
-## 1. Color System
+## 1. Logo Design System
+
+### Logo Structure
+The TalentOllie logo consists of two main elements:
+1. **Icon**: A circular gradient border with a diamond shape inside
+2. **Text**: "TalentOllie" text with gradient fill
+
+### Logo Specifications
+
+#### Dimensions
+```css
+/* Display Sizes (actual files should be 2x for retina) */
+--logo-width: 180px;      /* Can be adjusted based on context */
+--logo-height: 60px;      /* Maintain aspect ratio */
+--logo-icon-size: 40px;   /* Circular icon diameter */
+```
+
+#### Logo SVG Template
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="60" viewBox="0 0 180 60">
+  <defs>
+    <!-- Logo Icon Gradient -->
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Text Gradient (matches button gradient) -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e748b1;stop-opacity:1" />
+      <stop offset="33%" style="stop-color:#b947d9;stop-opacity:1" />
+      <stop offset="67%" style="stop-color:#7752e7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4567ed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Circular logo with gradient border -->
+  <circle cx="30" cy="30" r="25" fill="none" stroke="url(#logoGradient)" stroke-width="3"/>
+  
+  <!-- Diamond shape inside circle -->
+  <path d="M30 12 L48 30 L30 48 L12 30 Z" fill="url(#logoGradient)"/>
+  
+  <!-- Company name with gradient text -->
+  <text x="65" y="38" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="24" 
+        font-weight="600" 
+        fill="url(#textGradient)">
+    TalentOllie
+  </text>
+</svg>
+```
+
+#### Logo Creation Guidelines
+
+1. **Icon Proportions**:
+   - Circle radius: 25px (on a 60px height canvas)
+   - Stroke width: 3px
+   - Diamond vertices: 18px from center
+   - Icon positioned at x=30, y=30
+
+2. **Text Positioning**:
+   - Start x position: 65px (leaving 35px gap from icon)
+   - Vertical alignment: y=38px (slightly below center for optical balance)
+   - Font size: 24px
+   - Font weight: 600 (semibold)
+
+3. **Color Variations**:
+   - **Light Mode**: Gradient text as shown above
+   - **Dark Mode**: Same gradient (it adapts well to both backgrounds)
+
+4. **File Formats**:
+   - SVG for scalability
+   - PNG at 2x resolution for retina displays (360x120 for 180x60 display)
+   - Favicon: 32x32px PNG with just the icon element
+
+#### Implementation Example
+```jsx
+// React Component
+const Logo = ({ width = 180, height = 60, className = "" }) => (
+  <svg 
+    width={width} 
+    height={height} 
+    viewBox="0 0 180 60" 
+    className={className}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    {/* SVG content from template above */}
+  </svg>
+);
+
+// Next.js Image Component
+<Image
+  src="/assets/images/logo.png"
+  alt="TalentOllie Logo"
+  width={180}
+  height={60}
+  className="logo"
+/>
+```
+
+#### Logo Usage Rules
+1. **Minimum Size**: Never display smaller than 120px width
+2. **Clear Space**: Maintain clear space equal to the icon height (40px) around the logo
+3. **Backgrounds**: Works on both light and dark backgrounds
+4. **Modifications**: Do not stretch, rotate, or alter colors
+
+---
+
+## 2. Color System
 
 ### Primary Colors
 ```css
@@ -122,7 +232,262 @@ This document provides an exhaustive design system that can be used to replicate
 
 ---
 
-## 2. Typography
+## 3. Light Mode vs Dark Mode
+
+### Theme Philosophy
+TalentOllie uses a sophisticated dual-theme system that maintains brand consistency while optimizing readability and reducing eye strain in different lighting conditions.
+
+### Light Mode (Default)
+
+#### Characteristics
+- **Background**: Clean whites and subtle grays
+- **Text**: Dark grays for optimal contrast
+- **Accents**: Vibrant gradient colors that pop against light backgrounds
+- **Shadows**: Subtle, multi-layered for depth
+
+#### Color Palette
+```css
+/* Light Mode Base Colors */
+:root {
+  /* Backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f9fc;
+  --bg-tertiary: #f5f7fa;
+  
+  /* Text Colors */
+  --text-primary: #2f3749;    /* Main headings */
+  --text-secondary: #555960;  /* Body text */
+  --text-tertiary: #6f7780;   /* Muted text */
+  
+  /* Borders & Dividers */
+  --border-primary: #e5e5e5;
+  --border-secondary: #d5d7d8;
+  
+  /* Component Backgrounds */
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --nav-bg: rgba(255, 255, 255, 0.95);
+}
+```
+
+### Dark Mode
+
+#### Characteristics
+- **Background**: Rich, deep blacks and grays
+- **Text**: High-contrast whites with opacity variations
+- **Accents**: Adjusted gradient colors for dark backgrounds
+- **Shadows**: Minimal, using lighter colors for elevation
+
+#### Color Palette
+```css
+/* Dark Mode Color Overrides */
+.dark-mode {
+  /* Adjusted Primary Colors (more vibrant for dark backgrounds) */
+  --color-primary-1: #7f99ff;  /* Lighter blue */
+  --color-primary-2: #a080ff;  /* Lighter purple */
+  --color-primary-3: #dc5fff;  /* Lighter magenta */
+  --color-primary-4: #ff68cc;  /* Lighter pink */
+  
+  /* Dark Backgrounds */
+  --bg-primary: #0a0a0a;      /* Main background */
+  --bg-secondary: #141414;    /* Secondary background */
+  --bg-tertiary: #1a1a1a;     /* Tertiary background */
+  
+  /* Text Colors (using opacity for hierarchy) */
+  --text-primary: rgba(255, 255, 255, 1);      /* Headings */
+  --text-secondary: rgba(255, 255, 255, 0.9);  /* Body text */
+  --text-tertiary: rgba(255, 255, 255, 0.7);   /* Muted text */
+  
+  /* Borders & Dividers */
+  --border-primary: rgba(255, 255, 255, 0.1);
+  --border-secondary: rgba(255, 255, 255, 0.05);
+  
+  /* Component Backgrounds */
+  --card-bg: #141414;
+  --input-bg: #1a1a1a;
+  --nav-bg: rgba(16, 24, 40, 0.95);
+}
+```
+
+### Theme Implementation
+
+#### CSS Variables Approach
+```css
+/* Base setup */
+:root {
+  /* Define light mode as default */
+}
+
+/* Dark mode override */
+[data-theme="dark"],
+.dark-mode {
+  /* Override variables */
+}
+
+/* Component that adapts to theme */
+.card {
+  background: var(--card-bg);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-primary);
+}
+```
+
+#### React Implementation
+```jsx
+// Theme Context
+const ThemeContext = createContext({
+  theme: 'light',
+  toggleTheme: () => {},
+});
+
+// Theme Provider Component
+const ThemeProvider = ({ children }) => {
+  const [theme, setTheme] = useState('light');
+  
+  useEffect(() => {
+    // Check user preference
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    setTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+  }, []);
+  
+  useEffect(() => {
+    // Apply theme to document
+    document.documentElement.setAttribute('data-theme', theme);
+    document.body.classList.toggle('dark-mode', theme === 'dark');
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+  
+  const toggleTheme = () => {
+    setTheme(prev => prev === 'light' ? 'dark' : 'light');
+  };
+  
+  return (
+    <ThemeContext.Provider value={{ theme, toggleTheme }}>
+      {children}
+    </ThemeContext.Provider>
+  );
+};
+
+// Theme Toggle Component
+const ThemeToggle = () => {
+  const { theme, toggleTheme } = useContext(ThemeContext);
+  
+  return (
+    <button 
+      onClick={toggleTheme}
+      className="theme-toggle"
+      aria-label="Toggle theme"
+    >
+      {theme === 'light' ? '🌙' : '☀️'}
+    </button>
+  );
+};
+```
+
+### Component-Specific Adjustments
+
+#### Navigation
+```css
+/* Light Mode */
+.nav {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark Mode */
+.dark-mode .nav {
+  background: rgba(16, 24, 40, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+```
+
+#### Buttons
+```css
+/* Gradient button stays the same but shadow adjusts */
+.btn-gradient {
+  background-image: var(--gradient-primary-1);
+  box-shadow: 0 4px 15px rgba(69, 103, 237, 0.25);
+}
+
+.dark-mode .btn-gradient {
+  /* Slightly adjusted gradient for better visibility */
+  background-image: linear-gradient(
+    90deg,
+    #ff68cc 0%,
+    #dc5fff 33%,
+    #a080ff 67%,
+    #7f99ff 100%
+  );
+  box-shadow: 0 4px 15px rgba(127, 153, 255, 0.3);
+}
+```
+
+#### Forms
+```css
+/* Light Mode */
+.input {
+  background: #ffffff;
+  border: 1px solid rgba(52, 61, 85, 0.183);
+  color: var(--text-primary);
+}
+
+/* Dark Mode */
+.dark-mode .input {
+  background: var(--bg-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.dark-mode .input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+```
+
+### Best Practices
+
+1. **Contrast Ratios**:
+   - Light mode: Minimum 4.5:1 for normal text, 3:1 for large text
+   - Dark mode: Maintain same ratios with inverted colors
+
+2. **Color Adjustments**:
+   - Increase saturation by 10-20% in dark mode
+   - Reduce opacity instead of using gray colors in dark mode
+
+3. **Transitions**:
+   ```css
+   /* Smooth theme transitions */
+   * {
+     transition: background-color 0.3s ease, 
+                 color 0.3s ease,
+                 border-color 0.3s ease;
+   }
+   ```
+
+4. **Images & Media**:
+   ```css
+   /* Slightly dim images in dark mode */
+   .dark-mode img:not(.no-dim) {
+     opacity: 0.9;
+   }
+   
+   /* Invert icons if needed */
+   .dark-mode .icon-invert {
+     filter: invert(1);
+   }
+   ```
+
+5. **Testing**:
+   - Test with both themes at different times of day
+   - Ensure no information is lost when switching themes
+   - Verify gradient visibility on both backgrounds
+
+---
+
+## 4. Typography
 
 ### Font Families
 ```css
@@ -187,7 +552,7 @@ This document provides an exhaustive design system that can be used to replicate
 
 ---
 
-## 3. Spacing & Layout
+## 5. Spacing & Layout
 
 ### Spacing Scale
 ```css
@@ -238,7 +603,7 @@ This document provides an exhaustive design system that can be used to replicate
 
 ---
 
-## 4. Components
+## 6. Components
 
 ### Buttons
 ```css
@@ -382,7 +747,7 @@ This document provides an exhaustive design system that can be used to replicate
 
 ---
 
-## 5. Forms & Inputs
+## 7. Forms & Inputs
 
 ### Input Styles
 ```css
@@ -561,7 +926,7 @@ textarea.input {
 
 ---
 
-## 6. Effects & Animations
+## 8. Effects & Animations
 
 ### Transitions
 ```css
@@ -700,77 +1065,7 @@ textarea.input {
 
 ---
 
-## 7. Dark Mode
-
-### Dark Mode Colors
-```css
-/* Dark Mode Color Overrides */
-.dark-mode {
-  --color-primary-1: #7f99ff;
-  --color-primary-2: #a080ff;
-  --color-primary-3: #dc5fff;
-  --color-primary-4: #ff68cc;
-  
-  --color-dark-1: #0a0a0a;
-  --color-dark-2: #141414;
-  --color-dark-3: #1a1a1a;
-  --color-dark-4: #242424;
-  
-  --color-gray-1: rgba(255, 255, 255, 0.7);
-  --color-gray-2: rgba(255, 255, 255, 0.5);
-  --color-gray-3: rgba(255, 255, 255, 0.3);
-  
-  --color-gray-light-1: rgba(255, 255, 255, 0.05);
-  --color-gray-light-2: rgba(255, 255, 255, 0.03);
-  --color-gray-light-3: rgba(255, 255, 255, 0.1);
-}
-
-/* Dark Mode Backgrounds */
-.bg-dark-1 {
-  background-color: var(--color-dark-1);
-}
-
-.bg-dark-2 {
-  background-color: var(--color-dark-2);
-}
-
-.light-content {
-  color: rgba(255, 255, 255, 0.9);
-}
-
-.light-content h1,
-.light-content h2,
-.light-content h3,
-.light-content h4,
-.light-content h5,
-.light-content h6 {
-  color: #ffffff;
-}
-
-/* Dark Mode Components */
-.dark-mode .btn-gradient {
-  background-image: var(--gradient-primary-1-a);
-}
-
-.dark-mode .card {
-  background: var(--color-dark-2);
-  color: var(--color-gray-1);
-}
-
-.dark-mode .input-grad {
-  background: var(--color-dark-3);
-  border-color: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
-}
-
-.dark-mode .nav-background {
-  background: rgba(16, 24, 40, 0.95);
-}
-```
-
----
-
-## 8. Implementation Examples
+## 9. Implementation Examples
 
 ### Login Page Example
 ```jsx
