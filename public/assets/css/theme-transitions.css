@@ -1,0 +1,81 @@
+/* Theme Transition Styles */
+.theme-gradient * {
+  transition: background-color 0.3s ease, 
+              color 0.3s ease, 
+              border-color 0.3s ease,
+              background 0.3s ease,
+              opacity 0.3s ease,
+              box-shadow 0.3s ease,
+              fill 0.3s ease,
+              stroke 0.3s ease;
+}
+
+/* Prevent image transitions */
+.theme-gradient img,
+.theme-gradient video,
+.theme-gradient .bg-shape-4 {
+  transition: none !important;
+}
+
+/* Smooth gradient transitions */
+.theme-gradient .btn-mod,
+.theme-gradient .btn-mod-border,
+.theme-gradient .bg-gradient-primary,
+.theme-gradient .text-gradient,
+.theme-gradient .bg-gradient-gray-light-1,
+.theme-gradient .bg-dark-1,
+.theme-gradient .bg-dark-2 {
+  transition: all 0.3s ease;
+}
+
+/* Header transitions */
+.theme-gradient .main-nav {
+  transition: background-color 0.3s ease, 
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Dark mode specific transitions */
+.theme-gradient .dark-mode .bg-shape-4 {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Theme toggle button specific transitions */
+.theme-toggle {
+  transition: border-color 0.3s ease, 
+              background-color 0.3s ease;
+}
+
+.theme-toggle .toggle-thumb {
+  transition: left 0.3s ease, 
+              background 0.3s ease,
+              transform 0.3s ease;
+}
+
+.theme-toggle .toggle-icon {
+  transition: opacity 0.3s ease,
+              transform 0.3s ease;
+}
+
+/* Prevent layout shift during theme change */
+.theme-gradient {
+  min-height: 100vh;
+}
+
+/* Smooth scrollbar transitions */
+.theme-gradient::-webkit-scrollbar-track {
+  transition: background-color 0.3s ease;
+}
+
+.theme-gradient::-webkit-scrollbar-thumb {
+  transition: background-color 0.3s ease;
+}

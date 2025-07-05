@@ -1,0 +1,56 @@
+/* [project]/public/assets/css/theme-transitions.css [app-client] (css, ) */
+.theme-gradient * {
+  transition: background-color .3s, color .3s, border-color .3s, background .3s, opacity .3s, box-shadow .3s, fill .3s, stroke .3s;
+}
+
+.theme-gradient img, .theme-gradient video, .theme-gradient .bg-shape-4 {
+  transition: none !important;
+}
+
+.theme-gradient .btn-mod, .theme-gradient .btn-mod-border, .theme-gradient .bg-gradient-primary, .theme-gradient .text-gradient, .theme-gradient .bg-gradient-gray-light-1, .theme-gradient .bg-dark-1, .theme-gradient .bg-dark-2 {
+  transition: all .3s;
+}
+
+.theme-gradient .main-nav {
+  transition: background-color .3s, border-color .3s, box-shadow .3s;
+}
+
+.theme-gradient .dark-mode .bg-shape-4 {
+  animation: .3s fadeIn;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.theme-toggle {
+  transition: border-color .3s, background-color .3s;
+}
+
+.theme-toggle .toggle-thumb {
+  transition: left .3s, background .3s, transform .3s;
+}
+
+.theme-toggle .toggle-icon {
+  transition: opacity .3s, transform .3s;
+}
+
+.theme-gradient {
+  min-height: 100vh;
+}
+
+.theme-gradient::-webkit-scrollbar-track {
+  transition: background-color .3s;
+}
+
+.theme-gradient::-webkit-scrollbar-thumb {
+  transition: background-color .3s;
+}
+
+/*# sourceMappingURL=public_assets_css_theme-transitions_3ffd7f.css.map*/
