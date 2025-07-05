@@ -119,8 +119,8 @@ export default function Hero1() {
                   </div>
                   <div className="composition-6-image">
                     <Image
-                      src="/assets/images/demo-gradient/hs-image-1.jpg"
-                      alt="Image Description"
+                      src="/assets/images/hero-section.webp"
+                      alt="TalentOllie AI-Powered Hiring Platform"
                       width={872}
                       height={866}
                       className="wow scaleOutIn"
