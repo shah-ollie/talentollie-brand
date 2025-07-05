@@ -16,14 +16,14 @@ export default function Header7({ links }) {
           <Image
             src="/assets/images/demo-gradient/logo-dark.png"
             alt="TalentOllie Logo"
-            width={180}
+            width={200}
             height={60}
             className="light-mode-logo"
           />
           <Image
             src="/assets/images/demo-gradient/logo-white.png"
             alt="TalentOllie Logo"
-            width={180}
+            width={200}
             height={60}
             className="dark-mode-logo"
           />

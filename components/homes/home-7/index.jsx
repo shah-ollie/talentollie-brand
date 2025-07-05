@@ -7,8 +7,8 @@ import Dashboard from "./Dashboard";
 
 import Steps from "./Steps";
 import Banner from "./Banner";
-import Blog from "./Blog";
-import Newsletter from "./Newsletter";
+// import Blog from "./Blog"; // Removed Latest News section
+// import Newsletter from "./Newsletter"; // Removed Newsletter section
 import Testimonials from "./Testimonials";
 import Cta3 from "./Cta3";
 import Contact from "./Contact";
@@ -380,26 +380,7 @@ export default function Home7({ onePage = false, dark = false }) {
           <Banner />
         </div>
       </section>
-      <section
-        className={`page-section  scrollSpysection   ${
-          dark ? "bg-dark-1 light-content" : ""
-        }`}
-        id="blog"
-      >
-        <Blog />
-      </section>
-      <section
-        className={`page-section ${
-          dark
-            ? " bg-dark-2 bg-dark-alpha-90 light-content"
-            : "bg-gray-light-1 bg-light-alpha-90"
-        }   bg-scroll`}
-        style={{
-          backgroundImage: "url(/assets/images/demo-slick/section-bg-1.jpg)",
-        }}
-      >
-        <Newsletter />
-      </section>
+      {/* Removed Latest News and Newsletter sections */}
       <section
         className={`page-section overflow-hidden   ${
           dark ? "bg-dark-2 light-content" : ""
