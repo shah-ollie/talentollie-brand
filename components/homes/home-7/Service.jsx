@@ -123,12 +123,13 @@ export default function Service() {
               role="tabpanel"
             >
               <div className="services-7-content">
-                <div className="services-7-image">
+                <div className="services-7-image" style={{ position: 'relative', paddingBottom: '79%' }}>
                   <Image
                     src="/assets/images/demo-gradient/services/service-1.png"
                     width={1000}
                     height={790}
                     alt="AI Job Description Generator"
+                    style={{ objectFit: 'cover', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
@@ -144,12 +145,13 @@ export default function Service() {
               role="tabpanel"
             >
               <div className="services-7-content">
-                <div className="services-7-image">
+                <div className="services-7-image" style={{ position: 'relative', paddingBottom: '79%' }}>
                   <Image
                     src="/assets/images/demo-gradient/services/service-2.png"
                     alt="Smart TalkBot Screening"
                     width={1000}
                     height={790}
+                    style={{ objectFit: 'cover', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
@@ -165,12 +167,13 @@ export default function Service() {
               role="tabpanel"
             >
               <div className="services-7-content">
-                <div className="services-7-image">
+                <div className="services-7-image" style={{ position: 'relative', paddingBottom: '79%' }}>
                   <Image
                     src="/assets/images/demo-gradient/services/service-3.png"
                     alt="Intelligent Assessments"
                     width={1000}
                     height={790}
+                    style={{ objectFit: 'cover', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
@@ -186,12 +189,13 @@ export default function Service() {
               role="tabpanel"
             >
               <div className="services-7-content">
-                <div className="services-7-image">
+                <div className="services-7-image" style={{ position: 'relative', paddingBottom: '79%' }}>
                   <Image
                     src="/assets/images/demo-gradient/services/service-4.png"
                     alt="Behavioral AI Analysis"
                     width={1000}
                     height={790}
+                    style={{ objectFit: 'cover', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
@@ -207,12 +211,13 @@ export default function Service() {
               role="tabpanel"
             >
               <div className="services-7-content">
-                <div className="services-7-image">
+                <div className="services-7-image" style={{ position: 'relative', paddingBottom: '79%' }}>
                   <Image
-                    src="/assets/images/demo-gradient/services/service-1.png"
+                    src="/assets/images/placeholder.png"
                     alt="Conversational Apply"
                     width={1000}
                     height={790}
+                    style={{ objectFit: 'cover', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
                   />
                 </div>
                 <div className="small text-gray text-center mt-3">
