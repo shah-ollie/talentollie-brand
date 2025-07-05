@@ -1309,3 +1309,221 @@ export const Button = ({ variant, size, children, ...props }) => {
 - Keyboard navigation support
 
 This design system document provides everything needed to replicate the TalentOllie brand experience across any application. Use it as a single source of truth for all design decisions.
+
+---
+
+## 10. Technical Stack & Dependencies
+
+### Package Dependencies
+
+To recreate the TalentOllie UI, you'll need the following packages:
+
+#### Core Framework
+```json
+{
+  "next": "15.1.6",
+  "react": "19.0.0",
+  "react-dom": "19.0.0"
+}
+```
+
+#### UI Components & Libraries
+```json
+{
+  "@popperjs/core": "2.11.8",        // Tooltip positioning
+  "bootstrap": "^5.1.3",             // CSS framework foundation
+  "swiper": "^11.2.2",               // Modern touch slider
+  "tippy.js": "^6.3.7",              // Tooltip library
+  "react-photoswipe-gallery": "^3.0.1", // Image gallery
+  "photoswipe": "^5.4.4"             // Gallery lightbox
+}
+```
+
+#### Animation & Effects
+```json
+{
+  "jarallax": "^2.2.1",              // Parallax scrolling
+  "rellax": "^1.12.1",               // Lightweight parallax
+  "wowjs": "^1.1.3",                 // Scroll animations
+  "react-type-animation": "^3.2.0"   // Typewriter effects
+}
+```
+
+#### Layout & Masonry
+```json
+{
+  "isotope-layout": "^3.0.6",        // Masonry grid layouts
+  "imagesloaded": "^5.0.0"           // Image loading detection
+}
+```
+
+### CSS Dependencies
+
+The project uses a comprehensive CSS architecture:
+
+#### 1. Base Framework
+- **Bootstrap 5.1.3**: Provides grid system, utilities, and component foundations
+- Custom CSS variables system for theming
+
+#### 2. Icon Libraries
+- **Custom Icons** (`mi-*` prefix): Modern line icons
+- **Icomoon** (`icon-*` prefix): Additional icon set
+- **Font Awesome Brands**: Social media icons
+
+#### 3. Component CSS Files
+```css
+/* Required CSS imports in order */
+@import 'bootstrap.min.css';
+@import 'style.css';              /* Main custom styles */
+@import 'magnific-popup.css';     /* Lightbox styles */
+@import 'owl.carousel.css';       /* Carousel styles */
+@import 'splitting.css';          /* Text animations */
+@import 'YTPlayer.css';           /* Video player */
+@import 'vertical-rhythm.min.css'; /* Spacing system */
+```
+
+#### 4. Theme Files
+Multiple theme variations are available:
+- `demo-gradient.css` - Main gradient theme
+- `demo-main.css` - Classic theme
+- `demo-bold.css` - Bold typography theme
+- `demo-modern.css` - Modern minimal theme
+- And more...
+
+#### 5. Dark Mode Support
+- `talentolie-dark-mode.css` - Dark mode overrides
+- CSS variable-based theming system
+
+### Font Dependencies
+
+Google Fonts configuration:
+```html
+<!-- Primary Font -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Supporting Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+```
+
+### Installation Guide
+
+#### 1. Create Next.js Project
+```bash
+npx create-next-app@latest my-app
+cd my-app
+```
+
+#### 2. Install Dependencies
+```bash
+npm install @popperjs/core@2.11.8 bootstrap@5.1.3 imagesloaded@5.0.0 isotope-layout@3.0.6 jarallax@2.2.1 photoswipe@5.4.4 react-photoswipe-gallery@3.0.1 react-type-animation@3.2.0 rellax@1.12.1 swiper@11.2.2 tippy.js@6.3.7 wowjs@1.1.3
+```
+
+#### 3. CSS Setup
+Create a `styles` directory in your project and add:
+- Copy all CSS files from the template
+- Ensure proper import order in your global CSS file
+- Set up CSS variables in `:root`
+
+#### 4. Font Setup
+Add to your `app/layout.js`:
+```jsx
+import { Plus_Jakarta_Sans, DM_Sans, Inter } from 'next/font/google'
+
+const plusJakarta = Plus_Jakarta_Sans({ 
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700'],
+  variable: '--font-primary'
+})
+
+const dmSans = DM_Sans({ 
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  variable: '--font-secondary'
+})
+```
+
+### File Structure
+
+```
+/public
+  /assets
+    /css
+      - bootstrap.min.css
+      - style.css
+      - style-responsive.css
+      - talentolie-dark-mode.css
+      - [theme files]
+      - [plugin css files]
+    /images
+      - [logos]
+      - [backgrounds]
+      - [ui elements]
+    /webfonts
+      - icons.woff
+      - icomoon/
+      - font-awesome-brands/
+/components
+  /common
+  /headers
+  /footers
+  /home
+/styles
+  - globals.css
+  - [custom overrides]
+```
+
+### Implementation Tips
+
+1. **CSS Variable Usage**
+   - All colors should reference CSS variables
+   - Use variables for spacing, fonts, and shadows
+   - This enables easy theming and dark mode
+
+2. **Component Architecture**
+   - Create reusable components for buttons, cards, inputs
+   - Use CSS modules or styled-components for component styles
+   - Maintain consistent naming conventions
+
+3. **Animation Performance**
+   - Use CSS transforms for animations
+   - Leverage GPU acceleration with `will-change`
+   - Implement intersection observer for scroll animations
+
+4. **Responsive Design**
+   - Mobile-first approach
+   - Use Bootstrap's grid system as foundation
+   - Custom breakpoints: 576px, 768px, 992px, 1200px, 1400px
+
+5. **Dark Mode Implementation**
+   - Use CSS variables that can be overridden
+   - Add `.dark-mode` class to body
+   - Store preference in localStorage
+
+### Browser Support
+
+The design system is optimized for:
+- Chrome/Edge (latest 2 versions)
+- Firefox (latest 2 versions)
+- Safari (latest 2 versions)
+- Mobile Safari iOS 12+
+- Chrome Android
+
+### Performance Optimization
+
+1. **CSS Loading**
+   - Critical CSS inline
+   - Lazy load theme variations
+   - Minify all CSS files
+
+2. **Font Loading**
+   - Use `font-display: swap`
+   - Preload primary fonts
+   - Subset fonts to used characters
+
+3. **Image Optimization**
+   - Use Next.js Image component
+   - Implement lazy loading
+   - Serve WebP format with fallbacks
+
+This comprehensive technical documentation provides all the necessary information to recreate the TalentOllie UI system in any project.
