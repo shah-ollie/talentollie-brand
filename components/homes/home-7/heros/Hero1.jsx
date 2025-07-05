@@ -119,12 +119,13 @@ export default function Hero1() {
                   </div>
                   <div className="composition-6-image">
                     <Image
-                      src="/assets/images/hero-section.webp"
+                      src="/assets/images/hero-section.gif"
                       alt="TalentOllie AI-Powered Hiring Platform"
                       width={872}
                       height={866}
                       className="wow scaleOutIn"
                       data-wow-duration="1.2s"
+                      unoptimized // Required for animated GIFs
                     />
                   </div>
                 </div>
