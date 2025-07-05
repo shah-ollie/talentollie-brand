@@ -42,29 +42,65 @@ export default function About() {
                 <h4 className="section-descr gradient-text fw-bold mb-0">Our Core Values</h4>
               </div>
               <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.1s">
-                <div className="feature-icon-gradient mb-20">
-                  <i className="mi-favorite size-40"></i>
+                <div className="mb-20" style={{
+                  width: "80px",
+                  height: "80px",
+                  margin: "0 auto",
+                  background: "linear-gradient(90deg, #e748b1 0%, #b947d9 33%, #7752e7 67%, #4567ed 100%)",
+                  borderRadius: "50%",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center"
+                }}>
+                  <i className="mi-favorite size-40" style={{ color: "#ffffff" }}></i>
                 </div>
                 <h5 className="feature-title">Loyalty</h5>
                 <p className="text-gray">We're committed to your long-term hiring success</p>
               </div>
               <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.2s">
-                <div className="feature-icon-gradient mb-20">
-                  <i className="mi-lightbulb size-40"></i>
+                <div className="mb-20" style={{
+                  width: "80px",
+                  height: "80px",
+                  margin: "0 auto",
+                  background: "linear-gradient(90deg, #e748b1 0%, #b947d9 33%, #7752e7 67%, #4567ed 100%)",
+                  borderRadius: "50%",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center"
+                }}>
+                  <i className="mi-sun size-40" style={{ color: "#ffffff" }}></i>
                 </div>
                 <h5 className="feature-title">Intelligence</h5>
                 <p className="text-gray">Smart AI that learns and improves with every hire</p>
               </div>
               <div className="col-md-3 col-sm-6 mb-sm-30 text-center wow fadeInUp" data-wow-delay="0.3s">
-                <div className="feature-icon-gradient mb-20">
-                  <i className="mi-loop size-40"></i>
+                <div className="mb-20" style={{
+                  width: "80px",
+                  height: "80px",
+                  margin: "0 auto",
+                  background: "linear-gradient(90deg, #e748b1 0%, #b947d9 33%, #7752e7 67%, #4567ed 100%)",
+                  borderRadius: "50%",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center"
+                }}>
+                  <i className="mi-refresh size-40" style={{ color: "#ffffff" }}></i>
                 </div>
                 <h5 className="feature-title">Persistence</h5>
                 <p className="text-gray">Never giving up until we find your perfect match</p>
               </div>
               <div className="col-md-3 col-sm-6 text-center wow fadeInUp" data-wow-delay="0.4s">
-                <div className="feature-icon-gradient mb-20">
-                  <i className="mi-face size-40"></i>
+                <div className="mb-20" style={{
+                  width: "80px",
+                  height: "80px",
+                  margin: "0 auto",
+                  background: "linear-gradient(90deg, #e748b1 0%, #b947d9 33%, #7752e7 67%, #4567ed 100%)",
+                  borderRadius: "50%",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center"
+                }}>
+                  <i className="mi-heart size-40" style={{ color: "#ffffff" }}></i>
                 </div>
                 <h5 className="feature-title">Joy</h5>
                 <p className="text-gray">Making hiring a delightful experience for everyone</p>
@@ -94,8 +130,8 @@ export default function About() {
                   <div className="composition-7-border" />
                   <div className="composition-7-inner">
                     <Image
-                      src="/assets/images/demo-gradient/section-image-1.jpg"
-                      alt="Image Description"
+                      src="/assets/images/demo-gradient/core-value-loyalty.png"
+                      alt="Loyalty - Core Value"
                       width={238}
                       height={296}
                     />
@@ -105,8 +141,8 @@ export default function About() {
                   <div className="composition-7-border" />
                   <div className="composition-7-inner">
                     <Image
-                      src="/assets/images/demo-gradient/section-image-2.jpg"
-                      alt="Image Description"
+                      src="/assets/images/demo-gradient/core-value-intelligence.png"
+                      alt="Intelligence - Core Value"
                       width={398}
                       height={482}
                     />
@@ -116,8 +152,8 @@ export default function About() {
                   <div className="composition-7-border" />
                   <div className="composition-7-inner">
                     <Image
-                      src="/assets/images/demo-gradient/section-image-3.jpg"
-                      alt="Image Description"
+                      src="/assets/images/demo-gradient/core-value-persistence.png"
+                      alt="Persistence - Core Value"
                       width={460}
                       height={308}
                     />
@@ -127,8 +163,8 @@ export default function About() {
                   <div className="composition-7-border" />
                   <div className="composition-7-inner">
                     <Image
-                      src="/assets/images/demo-gradient/section-image-4.jpg"
-                      alt="Image Description"
+                      src="/assets/images/demo-gradient/core-value-joy.png"
+                      alt="Joy - Core Value"
                       width={368}
                       height={456}
                     />
